@@ -1,0 +1,17 @@
+@DontNetCore_ExceptionHandling_HostAddress = http://localhost:5256
+
+GET {{DontNetCore_ExceptionHandling_HostAddress}}/test/11
+Accept: application/json
+
+###
+
+GET {{DontNetCore_ExceptionHandling_HostAddress}}/test/0
+Accept: application/json
+
+###
+
+
+GET {{DontNetCore_ExceptionHandling_HostAddress}}/test/99
+Accept: application/json
+
+###
